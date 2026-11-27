@@ -1,0 +1,10 @@
+BEFORE FINAL SUBMISSION
+[ ] Open the HTML demo in a browser and take screenshots.
+[ ] Add screenshots to this folder.
+[ ] Configure a live no-code AI assistant if possible.
+[ ] Add its real share link and screenshots.
+[ ] Run the browser demo test cases and record actual outcomes.
+[ ] Add genuine feedback from a student, teacher, mentor, or senior if obtained.
+[ ] Add the full names of all team members.
+[ ] Verify all statistics and references in the original reports.
+[ ] Upload the folder/ZIP to Google Drive or OneDrive and copy the share link.

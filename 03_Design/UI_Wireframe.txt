@@ -1,0 +1,14 @@
++------------------------------------------------------+
+| EduNex AI                 Learning made easier       |
++------------------------------------------------------+
+| Choose a sample question or type your own             |
+|                                                      |
+| Student: Explain photosynthesis simply.              |
+|                                                      |
+| EduNex AI: Photosynthesis is how green plants use     |
+| sunlight, water and carbon dioxide to make food.     |
+|                                                      |
+| [Type your question here......................] [Ask] |
++------------------------------------------------------+
+
+This is a conceptual wireframe. The working browser demo is in 09_Prototype.

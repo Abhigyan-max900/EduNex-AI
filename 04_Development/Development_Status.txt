@@ -1,0 +1,21 @@
+COMPLETED IN THIS PROJECT PACKAGE
+- Project charter and problem identification.
+- SDG 4 and social sustainability connection.
+- Stakeholder and data requirements.
+- System design, workflow, and wireframe.
+- Interactive browser demonstration with sample responses.
+- Starter prompt for a no-code AI assistant.
+- Test plan and test report for the browser demo.
+- Presentation slides and evidence checklist.
+
+NOT YET COMPLETED / REQUIRES TEAM ACTION
+- Connecting the no-code prompt to a live AI model.
+- Testing with real student users.
+- Collecting genuine mentor/teacher feedback.
+- Deploying a public production application.
+- Verifying final academic response quality across subjects.
+
+TECHNOLOGIES
+- HTML, CSS, and JavaScript for the browser demonstration.
+- A no-code AI platform (such as a custom GPT or another platform available to the team) is proposed for live AI integration.
+- Prompt-based workflow for guiding educational explanations.

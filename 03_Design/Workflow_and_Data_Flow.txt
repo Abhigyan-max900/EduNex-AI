@@ -1,0 +1,16 @@
+WORKFLOW
+1. Student opens EduNex AI.
+2. Student types a question or chooses a sample question.
+3. The question is passed to the response layer.
+4. The assistant displays an explanation.
+5. Student can ask a follow-up or try another topic.
+6. Student may provide optional feedback.
+
+DATA FLOW
+Input: typed question and optional subject.
+Processing: prompt instructions guide how the answer should be written.
+Output: explanation shown in the chat.
+Feedback: optional rating/comment for later improvement.
+
+PRIVACY AND SAFETY
+Do not ask students to enter personal or sensitive details. Students should verify important information with teachers or trusted learning resources.

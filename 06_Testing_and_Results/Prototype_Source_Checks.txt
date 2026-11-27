@@ -1,0 +1,9 @@
+Static source checks performed on the included HTML prototype:
+- photosynthesis: PASS
+- linear equation: PASS
+- water cycle: PASS
+- empty input handling: PASS
+- unknown-topic fallback: PASS
+- clear chat control: PASS
+
+These are source-level checks only. Open the file in a browser and perform the interactive checks before reporting browser execution as completed.

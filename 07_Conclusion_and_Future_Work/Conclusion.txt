@@ -1,0 +1,2 @@
+CONCLUSION
+EduNex AI is a learning-support concept aligned with SDG 4. The project identifies the need for accessible explanations and proposes a simple question-and-answer assistant. The project package now includes planning, design, a browser demonstration, and a test plan. Live AI integration and real-user evaluation remain future implementation tasks.

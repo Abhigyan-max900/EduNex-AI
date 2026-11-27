@@ -1,0 +1,15 @@
+STAKEHOLDERS
+- Students: ask questions and use explanations.
+- Teachers: may review content quality and identify common learning gaps.
+- Parents: may support learning outside class.
+- Schools/colleges: may consider the tool as supplementary support.
+
+POTENTIAL DATA
+- Educational notes and subject explanations.
+- Publicly available learning materials.
+- Subject-wise question examples.
+- Student questions and optional feedback.
+- Survey responses about learning difficulties.
+
+DATA RESPONSIBILITY
+Use only material the team has permission to use. Avoid collecting names, phone numbers, student IDs, or sensitive personal information. Make feedback optional and explain its purpose.

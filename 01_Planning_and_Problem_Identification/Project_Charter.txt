@@ -1,0 +1,28 @@
+PROJECT NAME: EduNex AI
+TEAM NAME: EduNex AI
+TEAM MEMBER PROVIDED: Junaid Malik
+[TEAM TO COMPLETE] Add all other team members and roles.
+
+PROBLEM
+Many students struggle to understand academic topics because individual learning support is not always accessible, affordable, or personalised. Students may have different learning speeds and may not receive enough time to resolve every doubt in a classroom.
+
+AFFECTED GROUPS
+Students, teachers, parents, educational institutions, and communities—especially learners with limited access to additional academic support.
+
+WHY IT MATTERS
+Unaddressed learning gaps can affect confidence, academic progress, and future educational opportunities.
+
+PROJECT AIM
+Create an accessible learning-support assistant that explains academic topics in simple language and helps students practise concepts.
+
+SCOPE OF THE FIRST VERSION
+- A simple question-and-answer experience.
+- Clear explanations with examples.
+- Follow-up questions.
+- A prompt that encourages step-by-step teaching.
+- A small demonstration prototype.
+
+NOT IN THE FIRST VERSION
+- Replacing teachers.
+- Guaranteeing error-free answers.
+- Collecting sensitive student information.

@@ -1,0 +1,10 @@
+HOW TO SET UP THE LIVE NO-CODE ASSISTANT
+1. Open a no-code AI assistant builder available to your team.
+2. Create a new assistant named EduNex AI.
+3. Copy the full contents of Starter_Prompt.txt into its Instructions field.
+4. Save the assistant.
+5. Test it with the questions in 06_Testing_and_Results/Test_Cases.txt.
+6. If sharing is enabled, create a share link and add it to Implementation_Evidence.txt.
+7. Take genuine screenshots of the assistant answering questions.
+
+The exact menu names and sharing options depend on the platform. Do not claim a live assistant has been created until you have completed these steps.

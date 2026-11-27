@@ -1,0 +1,9 @@
+FUTURE WORK
+1. Connect the educational prompt to a live no-code AI assistant.
+2. Test answers across multiple subjects and difficulty levels.
+3. Ask a teacher or subject expert to review sample answers.
+4. Conduct a small, voluntary student usability test with consent.
+5. Add quizzes and practice questions.
+6. Add multilingual support if feasible.
+7. Improve accessibility and privacy.
+8. Track response quality using a documented evaluation rubric.

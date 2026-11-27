@@ -1,0 +1,21 @@
+TEST CASES FOR THE INCLUDED BROWSER DEMO
+
+1. Load the page
+Expected: EduNex AI title, chat area, sample prompts, and input are visible.
+2. Click a sample question
+Expected: The sample question and its matching demonstration response appear.
+3. Submit a supported topic
+Expected: The matching predefined explanation appears.
+4. Submit an unknown topic
+Expected: A fallback message explains that this demo has limited sample answers.
+5. Submit an empty question
+Expected: The page asks the user to enter a question.
+6. Clear the conversation
+Expected: The conversation returns to its initial state.
+
+LIVE AI TESTS (ONLY AFTER CONNECTING A NO-CODE MODEL)
+- Ask for a simple explanation of photosynthesis.
+- Ask for a step-by-step explanation of a basic equation.
+- Ask a follow-up question.
+- Ask an ambiguous question and check whether clarification is requested.
+Record actual answers and screenshots; do not assume they passed.

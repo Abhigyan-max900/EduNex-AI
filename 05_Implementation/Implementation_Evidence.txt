@@ -1,0 +1,13 @@
+BROWSER DEMO
+File: 09_Prototype/EduNex_AI_Demo.html
+Status: Included interactive demonstration with predefined sample answers and generic fallback.
+How to run: Open the HTML file in a modern browser. No installation or internet connection is required.
+
+LIVE AI ASSISTANT
+Status: Not connected yet.
+Platform used: [TEAM TO COMPLETE]
+Share link: [TEAM TO COMPLETE]
+Date configured: [TEAM TO COMPLETE]
+Screenshot filenames: [TEAM TO COMPLETE]
+
+Do not represent the offline demonstration as a live AI system.

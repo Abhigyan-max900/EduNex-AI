@@ -1,0 +1,15 @@
+OVERALL DESIGN
+EduNex AI is designed as a simple chat-based learning assistant. A student enters a question; instructions guide the assistant to use simple language, step-by-step explanations, and examples; the response is shown to the student. Students can ask follow-up questions.
+
+MAJOR COMPONENTS
+1. Student input: receives a question and optional subject.
+2. User interface: presents the chat screen.
+3. Prompt/instruction layer: guides the assistant's teaching style.
+4. Response engine: generates or supplies an answer.
+5. Output display: shows the explanation.
+6. Feedback: optional rating or comment.
+
+SYSTEM FLOW
+Student → Chat interface → Prompt/instruction layer → Response engine → Answer displayed → Follow-up / feedback.
+
+The included HTML demo uses a small set of sample responses and a generic fallback. A live AI response engine requires connecting the prompt to a no-code AI platform.

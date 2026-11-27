@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EduNex AI – Learning Assistant Demo</title>
+<style>
+:root{--navy:#17324d;--blue:#315f83;--pale:#edf4fa;--green:#eaf4e8;--ink:#243444;--muted:#667789}
+*{box-sizing:border-box}
+body{margin:0;background:#f3f6f9;color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+main{max-width:850px;margin:28px auto;padding:0 16px}
+header{background:linear-gradient(120deg,#17324d,#315f83);color:white;padding:22px 24px;border-radius:16px 16px 0 0}
+h1{margin:0 0 5px;font-size:26px}
+header p{margin:0;color:#e0eaf2}
+.notice{background:#fff8e8;border:1px solid #ead7a4;padding:10px 13px;font-size:13px;line-height:1.4}
+.panel{background:white;border:1px solid #d9e2ea;border-top:0;padding:18px}
+.samples{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+button{border:0;border-radius:9px;padding:10px 13px;background:var(--blue);color:white;cursor:pointer;font-weight:600}
+button.secondary{background:#e8eef4;color:var(--navy);border:1px solid #d3dde6}
+button:hover{filter:brightness(.96)}
+#chat{height:370px;overflow:auto;background:#f8fafc;border:1px solid #e0e7ee;border-radius:12px;padding:13px}
+.msg{max-width:88%;padding:11px 13px;border-radius:12px;margin:9px 0;white-space:pre-wrap;line-height:1.45}
+.user{margin-left:auto;background:#e6f0fa}
+.bot{margin-right:auto;background:var(--green)}
+.who{font-size:11px;font-weight:bold;color:#526477;margin-bottom:4px}
+form{display:flex;gap:8px;margin-top:12px}
+input{flex:1;min-width:0;border:1px solid #cbd7e1;border-radius:9px;padding:12px;font-size:15px}
+.small{font-size:12px;color:var(--muted);line-height:1.5}
+footer{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:12px}
+@media(max-width:600px){main{margin:10px auto}.msg{max-width:96%}#chat{height:430px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>EduNex AI</h1>
+  <p>Your friendly learning assistant · SDG 4: Quality Education</p>
+</header>
+<div class="notice"><b>Prototype note:</b> This is an offline demonstration with sample responses. It is not connected to a live AI model and has limited topics.</div>
+<section class="panel">
+  <b>Try a sample question</b>
+  <div class="samples">
+    <button class="secondary" type="button" data-q="Explain photosynthesis in simple words.">Photosynthesis</button>
+    <button class="secondary" type="button" data-q="Explain a simple linear equation with an example.">Linear equation</button>
+    <button class="secondary" type="button" data-q="What is the water cycle?">Water cycle</button>
+  </div>
+  <div id="chat" aria-live="polite">
+    <div class="msg bot"><div class="who">EduNex AI · Demo</div>Hello! Ask me about a learning topic, or choose one of the sample questions above.</div>
+  </div>
+  <form id="askForm">
+    <input id="question" autocomplete="off" placeholder="Type your academic question..." aria-label="Your question">
+    <button type="submit">Ask</button>
+  </form>
+  <footer>
+    <span class="small">Demo responses are predefined examples. Verify important facts with a teacher or trusted textbook.</span>
+    <button class="secondary" id="clear" type="button">Clear chat</button>
+  </footer>
+</section>
+</main>
+<script>
+const answers = [
+  {keys:["photosynthesis"], text:"Photosynthesis is the process by which green plants make their own food. They use energy from sunlight, water from the soil, and carbon dioxide from the air. The process mainly happens in the leaves, and oxygen is released.\\n\\nSimple summary: sunlight + water + carbon dioxide → plant food + oxygen."},
+  {keys:["linear equation","equation"], text:"A linear equation is an equation in which the variable has power 1.\\n\\nExample: x + 3 = 7\\nStep 1: Subtract 3 from both sides.\\nStep 2: x = 7 − 3\\nAnswer: x = 4.\\n\\nYou can check it: 4 + 3 = 7."},
+  {keys:["water cycle"], text:"The water cycle is the continuous movement of water between Earth's surface and the atmosphere.\\n\\n1. Evaporation: the Sun heats water and it becomes water vapour.\\n2. Condensation: water vapour cools and forms clouds.\\n3. Precipitation: water falls as rain, snow, or hail.\\n4. Collection: water gathers in rivers, lakes, and oceans."}
+];
+const chat=document.getElementById("chat");
+const input=document.getElementById("question");
+function addMessage(who,text,cls){
+  const wrap=document.createElement("div"); wrap.className="msg "+cls;
+  const label=document.createElement("div"); label.className="who"; label.textContent=who;
+  const body=document.createElement("div"); body.textContent=text;
+  wrap.append(label,body); chat.appendChild(wrap); chat.scrollTop=chat.scrollHeight;
+}
+function reply(q){
+  const clean=q.trim();
+  if(!clean){addMessage("EduNex AI · Demo","Please enter a question first.","bot");return;}
+  addMessage("You",clean,"user");
+  const lower=clean.toLowerCase();
+  const found=answers.find(a=>a.keys.some(k=>lower.includes(k)));
+  const response=found?found.text:"This offline demo currently has sample answers for photosynthesis, linear equations, and the water cycle. Try one of those topics. For a wider range of questions, connect the EduNex AI prompt to a live no-code AI assistant.";
+  addMessage("EduNex AI · Demo",response,"bot");
+  input.value="";
+}
+document.getElementById("askForm").addEventListener("submit",e=>{e.preventDefault();reply(input.value);});
+document.querySelectorAll("[data-q]").forEach(b=>b.addEventListener("click",()=>reply(b.dataset.q)));
+document.getElementById("clear").addEventListener("click",()=>{
+  chat.innerHTML="";
+  addMessage("EduNex AI · Demo","Conversation cleared. Ask a new question or choose a sample topic.","bot");
+});
+</script>
+</body>
+</html>
